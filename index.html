@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090b" />
+  <meta name="description" content="Ronak's portfolio — BCA student exploring software development and machine learning." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Ronak | Portfolio</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="nav-wrap shell">
+      <a class="brand" href="#top" aria-label="Ronak, home"><span class="brand-mark">R</span><span>RONAK<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> PERSONAL PORTFOLIO <span class="eyebrow-line"></span> 01</div>
+          <h1 id="hero-title">Hi, I’m <span>Ronak.</span></h1>
+          <p class="hero-subtitle">BCA student &amp; aspiring developer</p>
+          <p class="hero-description">Exploring software development and machine learning through projects, experiments, and a lot of learning.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects"><span aria-hidden="true">▶</span> Explore projects</a>
+            <a class="button secondary" href="#about"><span aria-hidden="true">ⓘ</span> About me</a>
+          </div>
+        </div>
+        <div class="hero-bottom"><span>RONAK / PORTFOLIO</span><span class="scroll-hint">SCROLL TO EXPLORE <b>↓</b></span></div>
+      </div>
+    </section>
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div><div class="kicker"><span></span> 01 / THE COLLECTION</div><h2 id="projects-title">Featured projects</h2><p>A selection of things I’ve built and explored.</p></div>
+          <div class="carousel-controls" aria-label="Project carousel controls"><button id="prev" aria-label="Previous projects">←</button><button id="next" aria-label="Next projects">→</button></div>
+        </div>
+        <div class="project-track" id="project-track" tabindex="0" aria-label="Featured projects"></div>
+        <div class="track-status"><span id="track-count" aria-live="polite"></span><div class="track-progress"><span id="track-progress"></span></div></div>
+      </div>
+    </section>
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="kicker"><span></span> 02 / THE STORY</div><h2 id="about-title">About me</h2>
+        <div class="about-grid">
+          <article class="panel about-main"><div class="panel-label">PROFILE</div><h3>Always learning, always building.</h3><p>I’m Ronak, a BCA student at Maharaja Surajmal Institute, affiliated with Guru Gobind Singh Indraprastha University. I’m exploring different areas of development, with a current interest in machine learning.</p><p>My experience includes frontend work, an Azure internship, and open-source contributions. I enjoy learning by building practical projects.</p></article>
+          <article class="panel"><div class="panel-label">EXPERIENCE &amp; EDUCATION</div><ul class="timeline"><li><b>Frontend Developer Intern</b><small>NCTE · Jun–Jul 2026</small></li><li><b>Growth Team Lead</b><small>DevSphereIndia · Sep 2025–Feb 2026</small></li><li><b>Azure Intern</b><small>Edunet Foundation · Jun–Jul 2024</small></li><li><b>Bachelor of Computer Applications</b><small>Maharaja Surajmal Institute</small></li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="shell"><div class="kicker"><span></span> 03 / THE TOOLKIT</div><h2 id="skills-title">Skills &amp; interests</h2><p class="section-intro">Tools I’ve worked with and areas I’m exploring.</p><div class="skills-grid" id="skills-grid"></div></div>
+    </section>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell"><div class="contact-panel"><div class="kicker"><span></span> 04 / CONNECT</div><h2 id="contact-title">Let’s connect.</h2><p>Have a project, an opportunity, or something to share? I’d love to hear from you.</p><div class="hero-actions"><a class="button primary" href="mailto:ronakbh949471@gmail.com">Email me ↗</a><a class="button secondary" href="https://www.linkedin.com/in/ronak-bh94" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/ronak-dev01" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell"><span>© <span id="year"></span> Ronak</span><a href="#top">Back to top ↑</a></div></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div><button class="dialog-close" aria-label="Close project details">×</button></dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
