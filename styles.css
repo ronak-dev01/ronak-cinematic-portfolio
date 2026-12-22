@@ -203,7 +203,8 @@ footer .row+.row{margin-top:48px;border-top:1px solid var(--line);padding-top:48
 footer small{margin-top:8px}
 .social{gap:24px;color:#fffc}
 #motion{color:#ff4955;text-transform:uppercase;letter-spacing:inherit}
-dialog{width:min(530px,92vw);border-radius:24px;box-shadow:0 20px 100px #000;padding:36px;background:#151414}
+html.reading{overflow:hidden;scroll-behavior:auto;scrollbar-gutter:stable}
+dialog{position:fixed;inset:0;margin:auto;width:min(530px,92vw);border-radius:24px;box-shadow:0 20px 100px #000;padding:36px;background:#151414}
 dialog[open]{animation:rise .4s var(--ease)}
 dialog::backdrop{background:#000c;backdrop-filter:blur(5px)}
 .close{position:absolute;right:18px;top:12px;font-size:26px;width:36px;text-align:center}
@@ -277,11 +278,12 @@ dialog .btn{padding:10px 16px}
  .rail>*:not(.active){scale:.91;opacity:.52}
  #projects h2{font-size:16vw;top:9%;color:#ffffff10}
  #projects>.steps{display:flex;bottom:12%}
- .archive{width:100%;display:flex}
+ .archive{width:100%;display:flex;justify-content:center}
  .folder{width:78vw}
  .movies{align-items:stretch}
  .movie{padding:24px;min-height:260px;background:#151515}
  .slot{rotate:0deg}
+ .slot .movie:is(:hover,:focus-visible){transform:none}
  .shown .slot{animation:none}
  .movie h4{font-size:22px}
  #contact{padding-top:90px}
@@ -299,6 +301,13 @@ dialog .btn{padding:10px 16px}
  .series .label{font-size:9px}
  .story .actions .btn{padding:11px 8px;font-size:10px}
  .steps button:after{width:16px}
+}
+@media(min-width:769px) and (max-height:500px){
+ .skill{height:85svh;min-height:245px;padding:18px;gap:6px}
+ .skill h4{font-size:22px;margin-bottom:5px}
+ .skill .tags{padding-top:6px}
+ .skill p{font-size:12px}
+ .pin .steps{bottom:0}
 }
 .paused *,.sleep *{animation-play-state:paused!important}
 .paused{scroll-behavior:auto}

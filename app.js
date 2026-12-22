@@ -54,6 +54,10 @@ movies.innerHTML=projects.map((p,i)=>`
  </button></div>`).join('');
 const cards=[...wheel.children],slots=[...movies.children],layers=$$('.layer');
 const modal=$('dialog');
+let returnY=0;
+function restoreArchive(){
+  window.scrollTo({top:returnY,behavior:'instant'});
+}
 movies.addEventListener('click',e=>{
   const i=slots.indexOf(e.target.closest('.slot'));
   if(i<0)return;
@@ -63,8 +67,16 @@ movies.addEventListener('click',e=>{
    <p>${p.desc} ${p.detail}</p>${tags(p.tags)}
    <div class="actions">${p.demo?link(p.demo,'Live demo','red'):''}
    ${p.repo?link('https://github.com/ronak-dev01/'+p.repo,'GitHub'):'<a class="btn" href="mailto:ronakbh949471@gmail.com?subject='+encodeURIComponent(p.title+' project inquiry')+'">Ask about project</a>'}</div>`;
+  returnY=window.scrollY;
+  root.classList.add('reading');
   modal.showModal();
+  restoreArchive();
   clearPointer();
+});
+modal.addEventListener('close',()=>{
+  root.classList.remove('reading');
+  restoreArchive();
+  schedule();
 });
 $('.close').onclick=()=>modal.close();
 modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
@@ -167,6 +179,10 @@ function schedule(){
 }
 function draw(){
   queued=false;
+  if(modal.open){
+    if(Math.abs(scrollY-returnY)>1)restoreArchive();
+    return;
+  }
   const vh=innerHeight;
   const skillRect=skillSection.getBoundingClientRect();
   const projectRect=archive.getBoundingClientRect();
