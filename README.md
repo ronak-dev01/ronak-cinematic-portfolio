@@ -26,3 +26,9 @@ MakeMyNotes and PushUforward are featured with placeholder descriptions until th
 This site can be hosted directly from the repository root with GitHub Pages. In repository Settings → Pages, select **Deploy from a branch**, then **main** and **/(root)**.
 
 The site has no build step or external runtime dependencies. It respects reduced-motion preferences and includes keyboard-accessible navigation and project dialogs.
+
+## Hero artwork
+
+`cinematic-ribbon.jpg` was created using the built-in image generation tool and converted to JPEG for web delivery. The generation prompt was
+
+> Create a premium cinematic 3D abstract artwork for a software developer portfolio website hero. Wide landscape 3:2 composition. A single sculptural, twisting folded ribbon of luminous deep crimson red brushed metallic foil, forming an elegant open loop and sweeping diagonal upward from lower left to upper right, with layered parallel fine grooves and sharp reflective edges. Dramatic red rim lighting, rich scarlet highlights, dark burgundy shadows. Background near-black charcoal with subtle grain and faint red atmospheric glow, seamless dark edges suitable for overlay in a black website. Gallery-quality sophisticated editorial art direction, realistic physical materials, high contrast. Sculpture centered with generous breathing room. No text, letters, logos, people, interface, borders or watermarks.

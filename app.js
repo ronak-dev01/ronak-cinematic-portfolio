@@ -23,7 +23,7 @@ const artwork = {
     <path d="M43 45h75M43 61h75M43 77h60M43 93h75M43 109h52" stroke="#b3444b" stroke-width="4" stroke-linecap="round" opacity=".65"/>
     <rect x="42" y="23" width="36" height="8" rx="3" fill="#922a36"/>
   </g>`,
-  forward: `<g transform="translate(122 76)" filter="url(#SHADOW)">
+  forward: `<g transform="translate(278 76) scale(-1 1)" filter="url(#SHADOW)">
     <path d="M0 33 48 0h36L36 33l48 33H48z" fill="#8b202e"/>
     <path d="M35 33 83 0h36L71 33l48 33H83z" fill="url(#PAPER)"/>
     <path d="m70 33 48-33h36l-48 33 48 33h-36z" fill="#ff756c"/>
