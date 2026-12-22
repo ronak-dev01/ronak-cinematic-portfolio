@@ -1,34 +1,18 @@
-# Ronak’s cinematic portfolio
+# Ronak • Developer Series
 
-A responsive, static portfolio inspired by a streaming-service interface. Built from scratch with HTML, CSS and JavaScript.
+[Open the portfolio](https://ronak-dev01.github.io/ronak-cinematic-portfolio/)
 
-## Run locally
+A personal portfolio built with HTML, CSS and plain JavaScript. The visual reference is [Sushmita’s portfolio](https://netflix-portfolio-kohl-beta.vercel.app/). The content and portrait belong to Ronak.
 
-Serve this folder with any static web server. For example, with Python installed:
+## Run and update
 
-```sh
-python -m http.server 8000
-```
+Open index.html or serve the directory with a static HTTP server. GitHub Pages publishes the root of main. There are no package installs or build steps.
 
-Open http://localhost:8000.
+- Edit the profile, navigation, contact address and footer in index.html.
+- Update the expertise, skills and projects collections in app.js. The contact form prepares a draft in the visitor’s email app. Change the address in both index.html and app.js if needed.
+- Update styles.css for layout, typography and motion. The portrait is ronak.jpg. The old ribbon artwork is unused.
+- Public projects can have a repo name and a public demo URL. Private projects omit the repo field.
 
-## Customize
+## Motion
 
-- Edit the `projects` and `skills` arrays in `app.js` to update the collection and toolkit.
-- Add `repo` and `demo` values to a project to display its links. Repository names are relative to `ronak-dev01`.
-- Edit the profile, experience and contact links in `index.html`.
-- Change colors and layouts in `styles.css`. The hero artwork is in `cinematic-ribbon.jpg`.
-
-MakeMyNotes and PushUforward are featured with placeholder descriptions until their repository links and details are available.
-
-## Deploy
-
-This site can be hosted directly from the repository root with GitHub Pages. In repository Settings → Pages, select **Deploy from a branch**, then **main** and **/(root)**.
-
-The site has no build step or external runtime dependencies. It respects reduced-motion preferences and includes keyboard-accessible navigation and project dialogs.
-
-## Hero artwork
-
-`cinematic-ribbon.jpg` was created using the built-in image generation tool and converted to JPEG for web delivery. The generation prompt was
-
-> Create a premium cinematic 3D abstract artwork for a software developer portfolio website hero. Wide landscape 3:2 composition. A single sculptural, twisting folded ribbon of luminous deep crimson red brushed metallic foil, forming an elegant open loop and sweeping diagonal upward from lower left to upper right, with layered parallel fine grooves and sharp reflective edges. Dramatic red rim lighting, rich scarlet highlights, dark burgundy shadows. Background near-black charcoal with subtle grain and faint red atmospheric glow, seamless dark edges suitable for overlay in a black website. Gallery-quality sophisticated editorial art direction, realistic physical materials, high contrast. Sculpture centered with generous breathing room. No text, letters, logos, people, interface, borders or watermarks.
+Scroll through the skills wheel on desktop, or swipe through cards on phones. The project folder opens as it enters the viewport. Click a card for details and press Escape to close. The footer can pause motion, and the page starts in a static layout when the device requests reduced motion. Scroll and pointer events are coalesced into animation frames. Offscreen sections suspend their decorative loops.

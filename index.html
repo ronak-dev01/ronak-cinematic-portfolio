@@ -1,70 +1,111 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#09090b" />
-  <meta name="description" content="Ronak's portfolio — BCA student exploring software development and machine learning." />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css" />
-  <title>Ronak | Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ronak • Developer Series</title>
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Ronak’s portfolio. Explore my BCA journey, machine learning experiments, web projects and internships.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preload" as="image" href="ronak.jpg">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script>if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.className='premiere'</script>
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
-    <div class="nav-wrap shell">
-      <a class="brand" href="#top" aria-label="Ronak, home"><span class="brand-mark">R</span><span>RONAK<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-      <nav id="navigation" aria-label="Main navigation">
-        <a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+<a class="skip" href="#projects">Skip to projects</a>
+<div class="intro" aria-hidden="true"><strong><i class="ping"></i>Ronak</strong></div>
+<div class="pointer" aria-hidden="true"><i></i><b></b><em></em></div>
+<main>
+<section id="home">
+  <div class="marquee" aria-hidden="true"><div>FEATURE FILM // WEB DEVELOPMENT • ORIGINAL SERIES // MACHINE LEARNING • BLOCKBUSTER // PYTHON • ACCLAIMED // PROBLEM SOLVING •&nbsp;</div></div>
+  <header class="wrap row">
+    <a class="logo" href="#home">RONAK <i></i></a>
+    <nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="btn red hire" href="#contact">Hire me</a>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-art" aria-hidden="true"></div>
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="live-dot"></span> PERSONAL PORTFOLIO <span class="eyebrow-line"></span> 01</div>
-          <h1 id="hero-title">Hi, I’m <span>Ronak.</span></h1>
-          <p class="hero-subtitle">BCA student &amp; aspiring developer</p>
-          <p class="hero-description">Exploring software development and machine learning through projects, experiments, and a lot of learning.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projects"><span aria-hidden="true">▶</span> Explore projects</a>
-            <a class="button secondary" href="#about"><span aria-hidden="true">ⓘ</span> About me</a>
-          </div>
-        </div>
-        <div class="hero-bottom"><span>RONAK / PORTFOLIO</span><span class="scroll-hint">SCROLL TO EXPLORE <b>↓</b></span></div>
+  <div class="wrap stage">
+    <div class="row series enter">
+      <div class="label"><i class="ping"></i><b>Netflix Developer Series</b><span>|</span> Seasons 2024 – 2026</div>
+      <div class="formats"><span>Web Dev 4K</span><span>Learning ML</span></div>
+    </div>
+    <div class="feature">
+      <div class="story">
+        <div class="role enter"><strong>BCA</strong> Student &amp; aspiring developer</div>
+        <h1 class="enter">RONAK<br><span>DEV.ENGINE</span></h1>
+        <div class="stack enter"><b>Final year</b><i></i>Python • Java • React<i></i><span>Web &amp; ML</span></div>
+        <p class="enter">I build web apps that help students plan their study time and organize notes. Lately, I’ve been learning how machine learning models make predictions.</p>
+        <div class="actions enter"><a class="btn play" href="#projects"><svg viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg>View projects</a><a class="btn" href="#contact"><i class="info">i</i> Contact me</a></div>
       </div>
-    </section>
-    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
-      <div class="shell">
-        <div class="section-heading">
-          <div><div class="kicker"><span></span> 01 / THE COLLECTION</div><h2 id="projects-title">Featured projects</h2><p>A selection of things I’ve built and explored.</p></div>
-          <div class="carousel-controls" aria-label="Project carousel controls"><button id="prev" aria-label="Previous projects">←</button><button id="next" aria-label="Next projects">→</button></div>
-        </div>
-        <div class="project-track" id="project-track" tabindex="0" aria-label="Featured projects"></div>
-        <div class="track-status"><span id="track-count" aria-live="polite"></span><div class="track-progress"><span id="track-progress"></span></div></div>
-      </div>
-    </section>
-    <section class="section about-section" id="about" aria-labelledby="about-title">
-      <div class="shell">
-        <div class="kicker"><span></span> 02 / THE STORY</div><h2 id="about-title">About me</h2>
-        <div class="about-grid">
-          <article class="panel about-main"><div class="panel-label">PROFILE</div><h3>Always learning, always building.</h3><p>I’m Ronak, a BCA student at Maharaja Surajmal Institute, affiliated with Guru Gobind Singh Indraprastha University. I’m exploring different areas of development, with a current interest in machine learning.</p><p>My experience includes frontend work, an Azure internship, and open-source contributions. I enjoy learning by building practical projects.</p></article>
-          <article class="panel"><div class="panel-label">EXPERIENCE &amp; EDUCATION</div><ul class="timeline"><li><b>Frontend Developer Intern</b><small>NCTE · Jun–Jul 2026</small></li><li><b>Growth Team Lead</b><small>DevSphereIndia · Sep 2025–Feb 2026</small></li><li><b>Azure Intern</b><small>Edunet Foundation · Jun–Jul 2024</small></li><li><b>Bachelor of Computer Applications</b><small>Maharaja Surajmal Institute</small></li></ul></article>
-        </div>
-      </div>
-    </section>
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="shell"><div class="kicker"><span></span> 03 / THE TOOLKIT</div><h2 id="skills-title">Skills &amp; interests</h2><p class="section-intro">Tools I’ve worked with and areas I’m exploring.</p><div class="skills-grid" id="skills-grid"></div></div>
-    </section>
-    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="shell"><div class="contact-panel"><div class="kicker"><span></span> 04 / CONNECT</div><h2 id="contact-title">Let’s connect.</h2><p>Have a project, an opportunity, or something to share? I’d love to hear from you.</p><div class="hero-actions"><a class="button primary" href="mailto:ronakbh949471@gmail.com">Email me ↗</a><a class="button secondary" href="https://www.linkedin.com/in/ronak-bh94" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/ronak-dev01" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="shell"><span>© <span id="year"></span> Ronak</span><a href="#top">Back to top ↑</a></div></footer>
-  <dialog id="project-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div><button class="dialog-close" aria-label="Close project details">×</button></dialog>
-  <script src="app.js" defer></script>
+      <div class="camera"><div class="portrait">
+        <div class="frame"><img src="ronak.jpg" width="460" height="460" alt="Ronak" fetchpriority="high"><span>Featured Dev</span><i></i></div>
+      </div></div>
+      <aside class="enter"><h3>Core stack &amp; awards</h3><p>Python, Java and JavaScript. Third in my first year of BCA at MSI, with 98/100 in data structures.</p></aside>
+    </div>
+    <div class="row endline enter"><span>Learning through projects</span><span>[ Portfolio release v3.0 ]</span></div>
+  </div>
+</section>
+<section id="about" class="chapter">
+  <div class="wrap">
+    <div class="label"><i class="ping"></i><b>Episode 01</b><span>|</span>About the developer</div>
+    <h2>Episode synopsis<br><span>Origin &amp; vision.</span></h2>
+    <div class="grid">
+      <article class="box glow"><em>01</em><h3>Cast &amp; background</h3>
+        <p class="lead">I’m <strong>Ronak</strong>, a final-year BCA student at Maharaja Surajmal Institute, Delhi.</p>
+        <p>I’m still exploring where I fit in tech. Right now I’m curious about how a model makes a prediction and how to explain that result to someone using a web app.</p>
+        <div class="tags"><span>Machine learning</span><span>Web development</span><span>Open source</span></div>
+      </article>
+      <article class="box glow"><em>02</em><h3>Milestones &amp; accolades</h3>
+        <ul><li>Built a responsive website during my frontend internship at <b>NCTE</b>.</li><li>Led the growth team at <b>DevSphereIndia</b> and contributed to <b>GirlScript Summer of Code</b>.</li><li>Completed an <b>Azure AI internship</b> with Edunet Foundation.</li></ul>
+        <small>// Season_01 highlights</small>
+      </article>
+      <article class="box wide glow"><div><h3>Production tech stack</h3><p class="lead">From my first Python notebook to a web app on Render.</p></div><div class="tags"><span>Python</span><span>Java</span><span>React</span><span>FastAPI</span><span>SQL</span><span>Git</span><span>JavaScript</span></div></article>
+    </div>
+  </div>
+</section>
+<section id="expertise" class="chapter">
+  <div class="wrap">
+    <div class="cut row"><div><div class="label"><i class="ping"></i><b>Episode 02</b><span>|</span>Core competencies</div>
+      <h2>Director’s cut<br><span>Technical capabilities.</span></h2></div>
+      <p>Four areas I’ve explored through internships, coursework and projects of my own.</p></div>
+    <div class="layers"></div>
+  </div>
+</section>
+<section id="skills" aria-label="Skills">
+  <div class="pin">
+    <h2>Skills</h2><div class="wheel rail" tabindex="0" aria-label="Skills carousel"></div>
+    <div class="steps" aria-label="Choose a skill"></div>
+  </div>
+</section>
+<section id="projects" aria-label="Projects">
+  <h2>Originals</h2>
+  <div class="archive">
+    <div class="folder" aria-hidden="true">Archive_slots<div class="lid"></div></div>
+    <div class="movies rail"></div>
+  </div>
+  <div class="steps" aria-label="Choose a project"></div>
+</section>
+<section id="contact" aria-label="Contact">
+  <h2>Contact</h2>
+  <form action="mailto:ronakbh949471@gmail.com" method="post" enctype="text/plain">
+    <div class="row"><h3 class="stamp"><i class="ping"></i> Episode 04 // Get in touch</h3><small>// Let’s build something cinematic</small></div>
+    <div class="fields">
+      <div><input name="first" placeholder="First Name" aria-label="First name" autocomplete="given-name" required maxlength="60">
+      <input name="last" placeholder="Last Name" aria-label="Last name" autocomplete="family-name" maxlength="60">
+      <input type="email" name="email" placeholder="Email Address" aria-label="Email address" autocomplete="email" required maxlength="180"></div>
+      <textarea name="message" placeholder="Type your message here..." aria-label="Message" required maxlength="1200"></textarea>
+    </div>
+    <div class="send"><label><input type="checkbox" required>I give permission to contact me at this email address.</label>
+    <div><p id="notice" role="status">This opens your email app. Review the draft there and send it to <a href="mailto:ronakbh949471@gmail.com">ronakbh949471@gmail.com</a>.</p>
+    <div class="row"><p>Have an idea for a project?<br>Tell me what you have in mind.</p><button class="btn red">Send message <span>→</span></button></div></div></div>
+  </form>
+</section>
+</main>
+<footer class="wrap">
+  <div class="row"><div><a class="logo" href="#home">RONAK <i></i></a><small>// Netflix Developer Series • Season 2026</small></div><nav aria-label="Footer"></nav></div>
+  <div class="row"><div class="social"><a href="https://github.com/ronak-dev01">GitHub //</a><a href="https://www.linkedin.com/in/ronak-bh94">LinkedIn //</a><a href="mailto:ronakbh949471@gmail.com">Email //</a></div><span>Studying in Delhi, IN</span></div>
+  <div class="row"><span>© 2026 Ronak. All rights reserved.</span><button id="motion" aria-pressed="false">Pause motion Ⅱ</button></div>
+</footer>
+<dialog aria-labelledby="projectTitle"><button class="close" aria-label="Close details">×</button><article></article></dialog>
 </body>
 </html>
